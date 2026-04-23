@@ -1,3 +1,4 @@
+#!/usr/bin/env python
 import torch
 import torch.nn as nn
 import numpy as np
@@ -220,8 +221,8 @@ if __name__ == '__main__':
         'gamma': 1.0,
 
         # ← change these to run each experiment
-        'activation': 'sigmoid',   # 'cos' | 'sigmoid' | 'tanh'
-        'lr': 0.0005,              # try: 5e-4, 1e-3, 1e-4
+        'activation': 'cos',   # 'cos' | 'sigmoid' | 'tanh'
+        'lr': 0.0003,              # try: 5e-4, 1e-3, 1e-4
         'epsilon': 0.1,            # try: 0.0, 0.1  (and decay below)
         'decay': False             # True  → ε decays from 0.1 → 0.001
     }
